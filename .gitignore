@@ -1,0 +1,11 @@
+# PowerShell / Pester
+TestResults/
+*.coveragexml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
